@@ -1,0 +1,6 @@
+{
+  "name": "Furniture Store",
+  "description": "Premium online furniture store featuring an interactive catalog, detailed filters, shopping cart, and a secure online checkout simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
